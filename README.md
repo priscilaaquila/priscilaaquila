@@ -1,7 +1,8 @@
 ## Oie, me chamo Priscila, bem-vindo(a) ao meu Github! 👋
 
-Sou desenvolvedora com foco em Frontend e UX/UI Design, dedicada a aprimorar constantemente minhas habilidades e criar códigos de alta qualidade.
-Gosto de unir tecnologia e design para entregar experiências digitais funcionais e intuitivas. Sinta-se à vontade para entrar em contato comigo😁
+Estudante de Engenharia de Computação na UFC, com experiência em desenvolvimento front-end e design de interfaces. Tenho interesse em desenvolvimento de software, Inteligência Artificial e construção de produtos digitais.
+
+Atualmente, participo do desenvolvimento front-end de uma plataforma multiagente para ideação cosmética e busco aprofundar meus conhecimentos em engenharia de IA e Machine Learning.
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
